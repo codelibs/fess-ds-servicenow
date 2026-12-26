@@ -1,0 +1,6 @@
+url=servicenow.url
+title=servicenow.title
+content=servicenow.content
+digest=servicenow.content
+last_modified=servicenow.updated
+role=servicenow.roles
